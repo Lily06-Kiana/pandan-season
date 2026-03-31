@@ -1,0 +1,7 @@
+{
+  "name": "Pandan Seasons",
+  "description": "A cultural and health-focused app showcasing Pandan leaves, products, and the Hainan Pandan project.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
